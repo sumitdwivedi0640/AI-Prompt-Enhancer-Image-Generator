@@ -1,0 +1,33 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Generated images & history (keep folder only)
+outputs/*
+!outputs/.gitkeep
+backend/outputs/*
+!backend/outputs/.gitkeep
+
+# Env & secrets
+.env
+.env.*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Hugging Face / model cache (if set locally)
+.cache/
