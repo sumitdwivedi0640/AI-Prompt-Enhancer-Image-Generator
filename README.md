@@ -1,10 +1,12 @@
-## AI Prompt Enhancer + Image Generator
+# AI Prompt Enhancer + Image Generator
 
 End-to-end GenAI app with:
 - FastAPI backend
 - Ollama-based prompt enhancement (with fallback)
 - Diffusers image generation (default `stabilityai/sdxl-turbo`)
 - React + Tailwind frontend for before/after comparison
+
+Repository: [github.com/sumitdwivedi0640/AI-Prompt-Enhancer-Image-Generator](https://github.com/sumitdwivedi0640/AI-Prompt-Enhancer-Image-Generator)
 
 ## Backend setup
 
